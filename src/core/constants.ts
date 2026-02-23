@@ -34,6 +34,26 @@ export const COLORS = {
   hud: '#00FFFF',
 };
 
+/** Player */
+export const MAX_PLAYER_SHOTS = 8;
+export const PLAYER_SHOT_SPEED = 2.0;    // depth units per second (rim→pit in 0.5s)
+export const SUPERZAPPER_USES = 2;        // uses per level
+
+/** Enemy speeds (depth units per second) */
+export const FLIPPER_SPEED = 0.25;
+export const TANKER_SPEED = 0.20;
+export const SPIKER_SPEED = 0.35;
+export const FUSEBALL_SPEED = 0.40;
+export const PULSAR_SPEED = 0.15;
+
+/** Enemy behavior timing */
+export const FLIPPER_FLIP_SPEED = 0.3;    // seconds to complete one flip
+export const PULSAR_CYCLE_TIME = 2.0;     // seconds between pulses
+export const PULSAR_PULSE_DURATION = 0.5; // seconds a pulse lasts
+
+/** Enemy projectiles */
+export const ENEMY_SHOT_SPEED = 1.2;      // depth units per second (pit→rim)
+
 /** Scoring */
 export const SCORE_FLIPPER = 150;
 export const SCORE_TANKER = 250;
