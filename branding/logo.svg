@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 256">
+  <g transform="translate(0,40) scale(0.6875)">
+    <rect width="256" height="256" rx="56" fill="#0B0B14"/>
+
+<g stroke="#4CC9F0" fill="none">
+  <line x1="128" y1="88" x2="52" y2="180" stroke-width="5"/>
+  <line x1="128" y1="88" x2="90" y2="196" stroke-width="5"/>
+  <line x1="128" y1="88" x2="128" y2="202" stroke-width="5"/>
+  <line x1="128" y1="88" x2="166" y2="196" stroke-width="5"/>
+  <line x1="128" y1="88" x2="204" y2="180" stroke-width="5"/>
+  <path d="M52 180 Q128 216 204 180" stroke-width="7"/>
+  <path d="M91 158 Q128 176 165 158" stroke-width="4" opacity="0.6"/>
+</g>
+<path d="M116 198 L128 180 L140 198 L128 212 Z" fill="#FFD166"/>
+
+  </g>
+  <text x="224" y="140" font-family="Montserrat, 'Segoe UI', 'DejaVu Sans', system-ui, sans-serif" font-size="84" font-weight="700" fill="#1B1F26">Tempest</text>
+  <text x="224" y="192" font-family="Montserrat, 'Segoe UI', 'DejaVu Sans', system-ui, sans-serif" font-size="32" font-weight="500" fill="#5A6472">Ride the rim.</text>
+</svg>
